@@ -1,6 +1,6 @@
 {
 	"Name": "Terror Trials",
-	"Version": 1772062428,
+	"Version": 1773796692,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "1x Vigos Shroud\n1x Annotated Blueprint\n1x Bloodied Blueprint, 1x Cut Coin",
 	"Tiers": [
@@ -4691,13 +4691,9 @@
 		{
 			"Name": "The Pig",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
-				"20",
-				"32",
-				"34",
-				"35",
-				"36"
+				"32"
 			],
 			"BalanceTiers": [
 				0,
@@ -4738,7 +4734,18 @@
 				"128"
 			],
 			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedPerks": [
+				"40",
+				"261",
+				"56",
+				"58",
+				"70",
+				"82",
+				"95",
+				"98",
+				"114",
+				"126"
+			],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
@@ -4792,7 +4799,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				"54"
 			],
 			"BalanceTiers": [
 				0
@@ -6303,7 +6310,7 @@
 		{
 			"Name": "The Mastermind",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"0"
 			],
